@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 let boxes=document.querySelectorAll(".box");
 let resetBtn=document.querySelector("#reset-btn");
 let turnO= true;//playreX,playerO
@@ -85,7 +85,7 @@ const checkWinner=() =>{
 };
 newGamebtn.addEventListener("click",resetGame);
 resetBtn.addEventListener("click",resetGame);
-=======
+
 let boxes=document.querySelectorAll(".box");
 let resetBtn=document.querySelector("#reset-btn");
 let turnO= true;//playreX,playerO
@@ -172,4 +172,4 @@ const checkWinner=() =>{
 };
 newGamebtn.addEventListener("click",resetGame);
 resetBtn.addEventListener("click",resetGame);
->>>>>>> d54a47e9dde9aabed244c5502a966f11155f03d7
+
