@@ -1,8 +1,8 @@
 let boxes=document.querySelectorAll(".box");
 let resetBtn=document.querySelector("#reset-btn");
 let turnO= true;//playreX,playerO
-let newGamebtn=document.querySelector("#new-btn");
-let msgContainer=document.querySelector(".msgContainer");
+let newGamebtn=document.querySelector("#New-btn");
+let msgContainer=document.querySelector(".msg-container");
 let msg=document.querySelector("#msg");
 const winPatterns =[
     [0,1,2],
@@ -56,7 +56,7 @@ for(let box of boxes){
 
 const showWinner=(winner) => {
 msg.innerText =`Congratulation, winner is ${winner}`;
-msgContainer.classlist.remove("hide");
+msgContainer.classList.remove("hide");
 disableBoxes();
 };
 const checkWinner=() =>{
