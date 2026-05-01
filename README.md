@@ -1,6 +1,10 @@
 # Tic-Tac-Toe Game
 
+**Live Demo:** [https://tic-tac-toe-game-pied-delta.vercel.app/](https://tic-tac-toe-game-pied-delta.vercel.app/)
+
 A classic Tic-Tac-Toe web application built with HTML, CSS, and Vanilla JavaScript. This project demonstrates foundational frontend development skills, including DOM manipulation, event handling, and game logic implementation.
+
+[![GitHub](https://img.shields.io/badge/GitHub-View_Source-blue?style=for-the-badge&logo=github)](https://github.com/Chhotu-Kumar-028/Tic-Tac-Toe-game)
 
 ## 🚀 Features
 
