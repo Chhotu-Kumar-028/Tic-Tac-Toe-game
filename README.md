@@ -42,5 +42,4 @@ To run this project locally, simply follow these steps:
 4. Once a player wins, the game announces the winner and disables further moves.
 5. Click **New Game** or **Reset Game** to clear the board and start a new round.
 
----
-*This project was developed to showcase core web development fundamentals and logical problem-solving.*
+
